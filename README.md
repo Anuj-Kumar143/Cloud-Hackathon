@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CloudWise — Service-Model & Cost Advisor
 
 ## 1. Project overview
@@ -130,3 +131,6 @@ npm run dev            # Runs on http://localhost:5173
 I declare that this project is my own individual submission built within the 48-hour hackathon window, and I can explain every file and make a live change during the viva.
 
 - **AI tools used:** Gemini (used to help scaffold full-stack React/Express code, design the cost estimation engine, draft the architecture diagram, and review README documentation).
+=======
+# Cloud-Hackathon
+>>>>>>> 1a8ce0236102f288befd88fa6a0d4a97240f16fe
