@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: cloudwise-backend
+    env: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ROLL_NO
+        sync: false
+      - key: PROBLEM_NUMBER
+        value: "2"
+      - key: MONGODB_URI
+        sync: false
+      - key: CORS_ORIGIN
+        sync: false
